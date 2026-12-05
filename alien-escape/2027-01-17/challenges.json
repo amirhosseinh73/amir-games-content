@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "sets": [
+    {
+      "id": "2027-01-17",
+      "start": "2027-01-17",
+      "challenges": [
+        {
+          "id": "c3_1",
+          "text": "Clear 3 levels",
+          "stat": "levels_cleared",
+          "target": 3,
+          "difficulty": "easy",
+          "reward": 60
+        },
+        {
+          "id": "c3_2",
+          "text": "Use Shield 1 time",
+          "stat": "shields_used",
+          "target": 1,
+          "difficulty": "easy",
+          "reward": 60
+        },
+        {
+          "id": "c3_3",
+          "text": "Collect 3 crystals in one level",
+          "stat": "level_crystals",
+          "target": 3,
+          "difficulty": "easy",
+          "reward": 60
+        },
+        {
+          "id": "c3_4",
+          "text": "Earn 8 stars",
+          "stat": "stars_earned",
+          "target": 8,
+          "difficulty": "easy",
+          "reward": 70
+        },
+        {
+          "id": "c3_5",
+          "text": "Use Astral Sight 6 times",
+          "stat": "starlock_used",
+          "target": 6,
+          "difficulty": "normal",
+          "reward": 120
+        },
+        {
+          "id": "c3_6",
+          "text": "Finish a level with 40 seconds left",
+          "stat": "level_seconds_left",
+          "target": 40,
+          "difficulty": "normal",
+          "reward": 150
+        },
+        {
+          "id": "c3_7",
+          "text": "Collect 350 coins",
+          "stat": "coins_collected",
+          "target": 350,
+          "difficulty": "hard",
+          "reward": 300
+        },
+        {
+          "id": "c3_8",
+          "text": "Play 50 rounds",
+          "stat": "rounds_played",
+          "target": 50,
+          "difficulty": "hard",
+          "reward": 300
+        },
+        {
+          "id": "c3_9",
+          "text": "Make 20 close calls",
+          "stat": "close_calls",
+          "target": 20,
+          "difficulty": "very_hard",
+          "reward": {
+            "currency": "crystals",
+            "amount": 2
+          }
+        },
+        {
+          "id": "c3_10",
+          "text": "Collect 180 crystals",
+          "stat": "crystals_collected",
+          "target": 180,
+          "difficulty": "extreme",
+          "reward": 900
+        }
+      ]
+    }
+  ]
+}

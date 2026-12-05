@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "sets": [
+    {
+      "id": "2026-12-06",
+      "start": "2026-12-06",
+      "challenges": [
+        {
+          "id": "c0_1",
+          "text": "Clear 3 levels",
+          "stat": "levels_cleared",
+          "target": 3,
+          "difficulty": "easy",
+          "reward": 60
+        },
+        {
+          "id": "c0_2",
+          "text": "Play 6 rounds",
+          "stat": "rounds_played",
+          "target": 6,
+          "difficulty": "easy",
+          "reward": 50
+        },
+        {
+          "id": "c0_3",
+          "text": "Earn 8 stars",
+          "stat": "stars_earned",
+          "target": 8,
+          "difficulty": "easy",
+          "reward": 70
+        },
+        {
+          "id": "c0_4",
+          "text": "Make 15 jumps in one level",
+          "stat": "level_jumps",
+          "target": 15,
+          "difficulty": "easy",
+          "reward": 50
+        },
+        {
+          "id": "c0_5",
+          "text": "Collect 150 coins",
+          "stat": "coins_collected",
+          "target": 150,
+          "difficulty": "normal",
+          "reward": 140
+        },
+        {
+          "id": "c0_6",
+          "text": "Earn 3 stars in one level",
+          "stat": "level_stars",
+          "target": 3,
+          "difficulty": "normal",
+          "reward": 120
+        },
+        {
+          "id": "c0_7",
+          "text": "Collect 80 crystals",
+          "stat": "crystals_collected",
+          "target": 80,
+          "difficulty": "hard",
+          "reward": 300
+        },
+        {
+          "id": "c0_8",
+          "text": "Clear 8 levels without a hit",
+          "stat": "levels_no_hit",
+          "target": 8,
+          "difficulty": "hard",
+          "reward": {
+            "currency": "crystals",
+            "amount": 1
+          }
+        },
+        {
+          "id": "c0_9",
+          "text": "Finish a level with 60 seconds left",
+          "stat": "level_seconds_left",
+          "target": 60,
+          "difficulty": "very_hard",
+          "reward": {
+            "currency": "crystals",
+            "amount": 2
+          }
+        },
+        {
+          "id": "c0_10",
+          "text": "Make 30 close calls",
+          "stat": "close_calls",
+          "target": 30,
+          "difficulty": "extreme",
+          "reward": 900
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "sets": [
+    {
+      "id": "2026-12-20",
+      "start": "2026-12-20",
+      "challenges": [
+        {
+          "id": "c1_1",
+          "text": "Collect 12 crystals",
+          "stat": "crystals_collected",
+          "target": 12,
+          "difficulty": "easy",
+          "reward": 60
+        },
+        {
+          "id": "c1_2",
+          "text": "Use Astral Sight 2 times",
+          "stat": "starlock_used",
+          "target": 2,
+          "difficulty": "easy",
+          "reward": 50
+        },
+        {
+          "id": "c1_3",
+          "text": "Collect 8 coins in one level",
+          "stat": "level_coins",
+          "target": 8,
+          "difficulty": "easy",
+          "reward": 60
+        },
+        {
+          "id": "c1_4",
+          "text": "Clear 4 levels",
+          "stat": "levels_cleared",
+          "target": 4,
+          "difficulty": "easy",
+          "reward": 80
+        },
+        {
+          "id": "c1_5",
+          "text": "Play 20 rounds",
+          "stat": "rounds_played",
+          "target": 20,
+          "difficulty": "normal",
+          "reward": 120
+        },
+        {
+          "id": "c1_6",
+          "text": "Make 3 close calls",
+          "stat": "close_calls",
+          "target": 3,
+          "difficulty": "normal",
+          "reward": 150
+        },
+        {
+          "id": "c1_7",
+          "text": "Earn 60 stars",
+          "stat": "stars_earned",
+          "target": 60,
+          "difficulty": "hard",
+          "reward": 350
+        },
+        {
+          "id": "c1_8",
+          "text": "Use Shield 10 times",
+          "stat": "shields_used",
+          "target": 10,
+          "difficulty": "hard",
+          "reward": 300
+        },
+        {
+          "id": "c1_9",
+          "text": "Collect 600 coins",
+          "stat": "coins_collected",
+          "target": 600,
+          "difficulty": "very_hard",
+          "reward": 550
+        },
+        {
+          "id": "c1_10",
+          "text": "Clear 20 levels without a hit",
+          "stat": "levels_no_hit",
+          "target": 20,
+          "difficulty": "extreme",
+          "reward": {
+            "currency": "crystals",
+            "amount": 3
+          }
+        }
+      ]
+    }
+  ]
+}

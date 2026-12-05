@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "sets": [
+    {
+      "id": "2027-01-03",
+      "start": "2027-01-03",
+      "challenges": [
+        {
+          "id": "c2_1",
+          "text": "Use Ghost 2 times",
+          "stat": "ghosts_used",
+          "target": 2,
+          "difficulty": "easy",
+          "reward": 60
+        },
+        {
+          "id": "c2_2",
+          "text": "Earn 2 stars in one level",
+          "stat": "level_stars",
+          "target": 2,
+          "difficulty": "easy",
+          "reward": 60
+        },
+        {
+          "id": "c2_3",
+          "text": "Collect 60 coins",
+          "stat": "coins_collected",
+          "target": 60,
+          "difficulty": "easy",
+          "reward": 60
+        },
+        {
+          "id": "c2_4",
+          "text": "Play 8 rounds",
+          "stat": "rounds_played",
+          "target": 8,
+          "difficulty": "easy",
+          "reward": 60
+        },
+        {
+          "id": "c2_5",
+          "text": "Clear 3 levels without a hit",
+          "stat": "levels_no_hit",
+          "target": 3,
+          "difficulty": "normal",
+          "reward": 150
+        },
+        {
+          "id": "c2_6",
+          "text": "Make 30 jumps in one level",
+          "stat": "level_jumps",
+          "target": 30,
+          "difficulty": "normal",
+          "reward": 120
+        },
+        {
+          "id": "c2_7",
+          "text": "Finish a level with 50 seconds left",
+          "stat": "level_seconds_left",
+          "target": 50,
+          "difficulty": "hard",
+          "reward": {
+            "currency": "crystals",
+            "amount": 1
+          }
+        },
+        {
+          "id": "c2_8",
+          "text": "Make 10 close calls",
+          "stat": "close_calls",
+          "target": 10,
+          "difficulty": "hard",
+          "reward": 350
+        },
+        {
+          "id": "c2_9",
+          "text": "Clear 40 levels",
+          "stat": "levels_cleared",
+          "target": 40,
+          "difficulty": "very_hard",
+          "reward": 600
+        },
+        {
+          "id": "c2_10",
+          "text": "Earn 135 stars",
+          "stat": "stars_earned",
+          "target": 135,
+          "difficulty": "extreme",
+          "reward": {
+            "currency": "crystals",
+            "amount": 3
+          }
+        }
+      ]
+    }
+  ]
+}

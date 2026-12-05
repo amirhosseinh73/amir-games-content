@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "sets": [
+    {
+      "id": "2027-02-14",
+      "start": "2027-02-14",
+      "challenges": [
+        {
+          "id": "c5_1",
+          "text": "Earn 2 stars in one level",
+          "stat": "level_stars",
+          "target": 2,
+          "difficulty": "easy",
+          "reward": 60
+        },
+        {
+          "id": "c5_2",
+          "text": "Collect 12 crystals",
+          "stat": "crystals_collected",
+          "target": 12,
+          "difficulty": "easy",
+          "reward": 60
+        },
+        {
+          "id": "c5_3",
+          "text": "Play 8 rounds",
+          "stat": "rounds_played",
+          "target": 8,
+          "difficulty": "easy",
+          "reward": 60
+        },
+        {
+          "id": "c5_4",
+          "text": "Use Ghost 2 times",
+          "stat": "ghosts_used",
+          "target": 2,
+          "difficulty": "easy",
+          "reward": 60
+        },
+        {
+          "id": "c5_5",
+          "text": "Use Shield 4 times",
+          "stat": "shields_used",
+          "target": 4,
+          "difficulty": "normal",
+          "reward": 140
+        },
+        {
+          "id": "c5_6",
+          "text": "Collect 15 coins in one level",
+          "stat": "level_coins",
+          "target": 15,
+          "difficulty": "normal",
+          "reward": 130
+        },
+        {
+          "id": "c5_7",
+          "text": "Earn 60 stars",
+          "stat": "stars_earned",
+          "target": 60,
+          "difficulty": "hard",
+          "reward": 350
+        },
+        {
+          "id": "c5_8",
+          "text": "Make 10 close calls",
+          "stat": "close_calls",
+          "target": 10,
+          "difficulty": "hard",
+          "reward": 350
+        },
+        {
+          "id": "c5_9",
+          "text": "Collect 600 coins",
+          "stat": "coins_collected",
+          "target": 600,
+          "difficulty": "very_hard",
+          "reward": 550
+        },
+        {
+          "id": "c5_10",
+          "text": "Clear 60 levels",
+          "stat": "levels_cleared",
+          "target": 60,
+          "difficulty": "extreme",
+          "reward": {
+            "currency": "crystals",
+            "amount": 3
+          }
+        }
+      ]
+    }
+  ]
+}
