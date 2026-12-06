@@ -2,30 +2,282 @@
   "version": 1,
   "days": [
     {
+      "day": 1,
       "type": "coins",
       "amount": 10
     },
     {
+      "day": 2,
       "type": "bullets",
       "amount": 5
     },
     {
+      "day": 3,
       "type": "coins",
       "amount": 20
     },
     {
+      "day": 4,
       "type": "heart",
       "amount": 1
     },
     {
+      "day": 5,
       "type": "ghost",
       "amount": 1
     },
     {
+      "day": 6,
       "type": "coins",
       "amount": 30
     },
     {
+      "day": 7,
+      "type": "coins",
+      "amount": 50
+    },
+    {
+      "day": 8,
+      "type": "coins",
+      "amount": 12
+    },
+    {
+      "day": 9,
+      "type": "bullets",
+      "amount": 5
+    },
+    {
+      "day": 10,
+      "type": "coins",
+      "amount": 23
+    },
+    {
+      "day": 11,
+      "type": "heart",
+      "amount": 1
+    },
+    {
+      "day": 12,
+      "type": "ghost",
+      "amount": 1
+    },
+    {
+      "day": 13,
+      "type": "coins",
+      "amount": 34
+    },
+    {
+      "day": 14,
+      "type": "coins",
+      "amount": 60
+    },
+    {
+      "day": 15,
+      "type": "coins",
+      "amount": 14
+    },
+    {
+      "day": 16,
+      "type": "bullets",
+      "amount": 6
+    },
+    {
+      "day": 17,
+      "type": "coins",
+      "amount": 26
+    },
+    {
+      "day": 18,
+      "type": "heart",
+      "amount": 1
+    },
+    {
+      "day": 19,
+      "type": "ghost",
+      "amount": 1
+    },
+    {
+      "day": 20,
+      "type": "coins",
+      "amount": 38
+    },
+    {
+      "day": 21,
+      "type": "coins",
+      "amount": 70
+    },
+    {
+      "day": 22,
+      "type": "coins",
+      "amount": 16
+    },
+    {
+      "day": 23,
+      "type": "bullets",
+      "amount": 6
+    },
+    {
+      "day": 24,
+      "type": "coins",
+      "amount": 29
+    },
+    {
+      "day": 25,
+      "type": "heart",
+      "amount": 1
+    },
+    {
+      "day": 26,
+      "type": "ghost",
+      "amount": 1
+    },
+    {
+      "day": 27,
+      "type": "coins",
+      "amount": 42
+    },
+    {
+      "day": 28,
+      "type": "coins",
+      "amount": 80
+    },
+    {
+      "day": 29,
+      "type": "coins",
+      "amount": 18
+    },
+    {
+      "day": 30,
+      "type": "bullets",
+      "amount": 7
+    },
+    {
+      "day": 31,
+      "type": "coins",
+      "amount": 32
+    },
+    {
+      "day": 32,
+      "type": "heart",
+      "amount": 1
+    },
+    {
+      "day": 33,
+      "type": "ghost",
+      "amount": 2
+    },
+    {
+      "day": 34,
+      "type": "coins",
+      "amount": 46
+    },
+    {
+      "day": 35,
+      "type": "coins",
+      "amount": 90
+    },
+    {
+      "day": 36,
+      "type": "coins",
+      "amount": 20
+    },
+    {
+      "day": 37,
+      "type": "bullets",
+      "amount": 7
+    },
+    {
+      "day": 38,
+      "type": "coins",
+      "amount": 35
+    },
+    {
+      "day": 39,
+      "type": "heart",
+      "amount": 1
+    },
+    {
+      "day": 40,
+      "type": "ghost",
+      "amount": 2
+    },
+    {
+      "day": 41,
+      "type": "coins",
+      "amount": 50
+    },
+    {
+      "day": 42,
+      "type": "coins",
+      "amount": 100
+    },
+    {
+      "day": 43,
+      "type": "coins",
+      "amount": 22
+    },
+    {
+      "day": 44,
+      "type": "bullets",
+      "amount": 8
+    },
+    {
+      "day": 45,
+      "type": "coins",
+      "amount": 38
+    },
+    {
+      "day": 46,
+      "type": "heart",
+      "amount": 2
+    },
+    {
+      "day": 47,
+      "type": "ghost",
+      "amount": 2
+    },
+    {
+      "day": 48,
+      "type": "coins",
+      "amount": 54
+    },
+    {
+      "day": 49,
+      "type": "coins",
+      "amount": 110
+    },
+    {
+      "day": 50,
+      "type": "coins",
+      "amount": 24
+    },
+    {
+      "day": 51,
+      "type": "bullets",
+      "amount": 8
+    },
+    {
+      "day": 52,
+      "type": "coins",
+      "amount": 41
+    },
+    {
+      "day": 53,
+      "type": "heart",
+      "amount": 2
+    },
+    {
+      "day": 54,
+      "type": "ghost",
+      "amount": 2
+    },
+    {
+      "day": 55,
+      "type": "coins",
+      "amount": 58
+    },
+    {
+      "day": 56,
       "type": "skin",
       "amount": 1,
       "skin": "player-clover"
