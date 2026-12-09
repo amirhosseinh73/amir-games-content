@@ -1,0 +1,307 @@
+{
+  "format": 6,
+  "id": 2,
+  "chapter": 1,
+  "level_in_chapter": 2,
+  "archetype": "moon_maze",
+  "system_name": "Alpha Centauri",
+  "star_type": 4,
+  "seed": 15939,
+  "hand_tuned": true,
+  "boss": false,
+  "rift": false,
+  "crystals_required": 3,
+  "speed_scale": 1.033,
+  "par": 44.6,
+  "time_limit": 113,
+  "gate_zone_orbits": 0,
+  "hunter": 1,
+  "warden": {
+    "enabled": false,
+    "interval_s": 3,
+    "volley_size": 1,
+    "telegraph_s": 1,
+    "plug_life_s": 2
+  },
+  "idle": {
+    "enabled": false,
+    "base_limit_s": 0,
+    "hunter_type": 1
+  },
+  "orbits": [
+    {
+      "index": 0,
+      "flow": 0,
+      "planet": "Alpha Centauri",
+      "moons": 0,
+      "hazards": [],
+      "items": []
+    },
+    {
+      "index": 1,
+      "flow": -0.5,
+      "planet": "Alpha Centauri b",
+      "moons": 1,
+      "hazards": [
+        {
+          "kind": 0,
+          "start_angle_deg": 38.7,
+          "scale": 0.85,
+          "moon_count": 1
+        },
+        {
+          "kind": 15,
+          "start_angle_deg": 141.5,
+          "speed_mult": 0.85,
+          "scale": 0.98
+        },
+        {
+          "kind": 5,
+          "start_angle_deg": 264.3,
+          "speed_mult": 1.3,
+          "scale": 0.86
+        }
+      ],
+      "items": []
+    },
+    {
+      "index": 2,
+      "flow": -0.5,
+      "planet": "Asteroid Ring",
+      "moons": 0,
+      "hazards": [
+        {
+          "kind": 0,
+          "start_angle_deg": 318.2,
+          "scale": 0.82
+        },
+        {
+          "kind": 1,
+          "start_angle_deg": 80.2
+        },
+        {
+          "kind": 3,
+          "start_angle_deg": 161.9,
+          "speed_mult": 1.2,
+          "scale": 0.76
+        },
+        {
+          "kind": 3,
+          "start_angle_deg": 263,
+          "speed_mult": 0.7,
+          "scale": 0.89
+        }
+      ],
+      "items": []
+    },
+    {
+      "index": 3,
+      "flow": 0.5,
+      "planet": "Debris Belt",
+      "moons": 0,
+      "hazards": [
+        {
+          "kind": 0,
+          "start_angle_deg": 15,
+          "scale": 0.83
+        },
+        {
+          "kind": 1,
+          "start_angle_deg": 181.6
+        }
+      ],
+      "items": []
+    },
+    {
+      "index": 4,
+      "flow": -0.5,
+      "planet": "Ice Fragment",
+      "moons": 0,
+      "hazards": [
+        {
+          "kind": 0,
+          "start_angle_deg": 225.3,
+          "scale": 0.85
+        },
+        {
+          "kind": 15,
+          "start_angle_deg": 33.7,
+          "speed_mult": 0.7,
+          "scale": 0.74
+        }
+      ],
+      "items": [
+        {
+          "kind": 0,
+          "angle_deg": 8.4
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "flow": -1,
+      "planet": "Dust Band",
+      "moons": 0,
+      "hazards": [
+        {
+          "kind": 0,
+          "start_angle_deg": 323,
+          "scale": 0.86
+        },
+        {
+          "kind": 15,
+          "start_angle_deg": 68.2,
+          "speed_mult": 0.75,
+          "scale": 0.75
+        },
+        {
+          "kind": 5,
+          "start_angle_deg": 139.1,
+          "speed_mult": 1.3,
+          "scale": 0.88
+        },
+        {
+          "kind": 15,
+          "start_angle_deg": 215,
+          "speed_mult": 0.8,
+          "scale": 0.78
+        }
+      ],
+      "items": [
+        {
+          "kind": 0,
+          "angle_deg": 4.5
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "flow": -0.5,
+      "planet": "Captured Body",
+      "moons": 0,
+      "hazards": [
+        {
+          "kind": 0,
+          "start_angle_deg": 222.8,
+          "scale": 0.81
+        },
+        {
+          "kind": 15,
+          "start_angle_deg": 45.6,
+          "speed_mult": 0.8,
+          "scale": 0.91
+        }
+      ],
+      "items": []
+    },
+    {
+      "index": 7,
+      "flow": -1,
+      "planet": "Shepherd Moon",
+      "moons": 0,
+      "hazards": [
+        {
+          "kind": 0,
+          "start_angle_deg": 16.9,
+          "scale": 0.89
+        },
+        {
+          "kind": 3,
+          "start_angle_deg": 199.3,
+          "speed_mult": 0.7,
+          "scale": 0.89
+        }
+      ],
+      "items": []
+    },
+    {
+      "index": 8,
+      "flow": -0.5,
+      "planet": "Outer Belt",
+      "moons": 0,
+      "hazards": [
+        {
+          "kind": 0,
+          "start_angle_deg": 280.6,
+          "scale": 0.99
+        },
+        {
+          "kind": 3,
+          "start_angle_deg": 36.3,
+          "speed_mult": 0.9,
+          "scale": 0.8
+        }
+      ],
+      "items": []
+    }
+  ],
+  "virtual_orbits": [
+    {
+      "between": 1,
+      "slot": 0,
+      "flow": -1.35,
+      "items": [
+        {
+          "kind": 10,
+          "angle_deg": 350.8
+        },
+        {
+          "kind": 0,
+          "angle_deg": 350.8
+        },
+        {
+          "kind": 1,
+          "angle_deg": 350.8
+        }
+      ]
+    },
+    {
+      "between": 2,
+      "slot": 0,
+      "flow": -2.25,
+      "items": [
+        {
+          "kind": 0,
+          "angle_deg": 341.8
+        }
+      ]
+    },
+    {
+      "between": 4,
+      "slot": 0,
+      "flow": 2.4,
+      "items": [
+        {
+          "kind": 10,
+          "angle_deg": 46.9
+        }
+      ]
+    },
+    {
+      "between": 6,
+      "slot": 0,
+      "flow": 2.4,
+      "items": [
+        {
+          "kind": 10,
+          "angle_deg": 51.8
+        },
+        {
+          "kind": 0,
+          "angle_deg": 51.8
+        }
+      ]
+    },
+    {
+      "between": 7,
+      "slot": 0,
+      "flow": 2.4,
+      "items": [
+        {
+          "kind": 0,
+          "angle_deg": 52.2
+        }
+      ]
+    }
+  ]
+}

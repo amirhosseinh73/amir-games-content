@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "shop_ads": {
+    "coins": {
+      "reward": 50,
+      "cooldown_s": 300
+    },
+    "crystals": {
+      "reward": 5,
+      "daily_cap": 8,
+      "cooldown_s": 600
+    }
+  }
+}

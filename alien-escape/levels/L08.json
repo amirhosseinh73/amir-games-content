@@ -1,0 +1,640 @@
+{
+  "format": 6,
+  "id": 8,
+  "chapter": 1,
+  "level_in_chapter": 8,
+  "archetype": "planet_gauntlet",
+  "system_name": "Luyten's Star",
+  "star_type": 1,
+  "seed": 63453,
+  "hand_tuned": false,
+  "boss": false,
+  "rift": false,
+  "crystals_required": 3,
+  "speed_scale": 1.418,
+  "par": 46.8,
+  "time_limit": 89.9,
+  "gate_zone_orbits": 0,
+  "hunter": 1,
+  "warden": {
+    "enabled": false,
+    "interval_s": 3,
+    "volley_size": 1,
+    "telegraph_s": 1,
+    "plug_life_s": 2
+  },
+  "idle": {
+    "enabled": true,
+    "base_limit_s": 0,
+    "hunter_type": 1
+  },
+  "orbits": [
+    {
+      "index": 0,
+      "flow": 0,
+      "planet": "Luyten's Star",
+      "moons": 0,
+      "hazards": [],
+      "items": []
+    },
+    {
+      "index": 1,
+      "flow": -0.5,
+      "planet": "Luyten's Star b",
+      "moons": 1,
+      "hazards": [
+        {
+          "kind": 0,
+          "start_angle_deg": 48.4,
+          "scale": 0.91,
+          "moon_count": 1
+        },
+        {
+          "kind": 2,
+          "start_angle_deg": 92.5,
+          "speed_mult": 0.85,
+          "scale": 0.98
+        },
+        {
+          "kind": 1,
+          "start_angle_deg": 132.5
+        },
+        {
+          "kind": 3,
+          "start_angle_deg": 169.8,
+          "speed_mult": 0.75,
+          "scale": 0.71
+        },
+        {
+          "kind": 5,
+          "start_angle_deg": 218.7,
+          "speed_mult": 1.35,
+          "scale": 0.87
+        },
+        {
+          "kind": 1,
+          "start_angle_deg": 262.2
+        },
+        {
+          "kind": 15,
+          "start_angle_deg": 302,
+          "speed_mult": 1.1,
+          "scale": 0.75
+        },
+        {
+          "kind": 15,
+          "start_angle_deg": 327.5,
+          "speed_mult": 0.8,
+          "scale": 0.96
+        }
+      ],
+      "items": [
+        {
+          "kind": 0,
+          "angle_deg": 359.5
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "flow": -0.5,
+      "planet": "Luyten's Star c",
+      "moons": 1,
+      "hazards": [
+        {
+          "kind": 0,
+          "start_angle_deg": 264.9,
+          "scale": 0.99,
+          "moon_count": 1
+        },
+        {
+          "kind": 4,
+          "start_angle_deg": 281.6,
+          "speed_mult": 0.8,
+          "arc_deg": 95
+        },
+        {
+          "kind": 1,
+          "start_angle_deg": 341.7
+        },
+        {
+          "kind": 6,
+          "start_angle_deg": 18.1,
+          "speed_mult": 0.9,
+          "pulse_phase_deg": 54
+        },
+        {
+          "kind": 2,
+          "start_angle_deg": 41.4,
+          "speed_mult": 1.15,
+          "scale": 0.91
+        },
+        {
+          "kind": 3,
+          "start_angle_deg": 271.7,
+          "speed_mult": 0.7
+        },
+        {
+          "kind": 5,
+          "start_angle_deg": 297.4,
+          "speed_mult": 0.85
+        },
+        {
+          "kind": 6,
+          "start_angle_deg": 111.5,
+          "speed_mult": 1.1,
+          "pulse_phase_deg": 261
+        },
+        {
+          "kind": 3,
+          "start_angle_deg": 271.7,
+          "speed_mult": 0.7
+        }
+      ],
+      "items": []
+    },
+    {
+      "index": 3,
+      "flow": -0.5,
+      "planet": "Debris Belt",
+      "moons": 0,
+      "hazards": [
+        {
+          "kind": 0,
+          "start_angle_deg": 168.2,
+          "scale": 0.83
+        },
+        {
+          "kind": 3,
+          "start_angle_deg": 266.6,
+          "speed_mult": 0.7,
+          "scale": 0.83
+        },
+        {
+          "kind": 15,
+          "start_angle_deg": 345.5,
+          "speed_mult": 1.3,
+          "scale": 0.92
+        },
+        {
+          "kind": 5,
+          "start_angle_deg": 28.3,
+          "speed_mult": 0.9,
+          "scale": 0.79
+        },
+        {
+          "kind": 15,
+          "start_angle_deg": 115.1,
+          "speed_mult": 1.1,
+          "scale": 0.89
+        },
+        {
+          "kind": 5,
+          "start_angle_deg": 297.4,
+          "speed_mult": 0.85
+        }
+      ],
+      "items": []
+    },
+    {
+      "index": 4,
+      "flow": -1,
+      "planet": "Ice Fragment",
+      "moons": 0,
+      "hazards": [
+        {
+          "kind": 0,
+          "start_angle_deg": 275.8,
+          "scale": 0.88
+        },
+        {
+          "kind": 1,
+          "start_angle_deg": 296.7
+        },
+        {
+          "kind": 1,
+          "start_angle_deg": 346.7
+        },
+        {
+          "kind": 5,
+          "start_angle_deg": 29.3,
+          "speed_mult": 0.7,
+          "scale": 0.79
+        },
+        {
+          "kind": 3,
+          "start_angle_deg": 61.8,
+          "speed_mult": 1.35,
+          "scale": 0.77
+        },
+        {
+          "kind": 4,
+          "start_angle_deg": 105.3,
+          "speed_mult": 0.9,
+          "arc_deg": 149
+        },
+        {
+          "kind": 6,
+          "start_angle_deg": 184.4,
+          "speed_mult": 1.05,
+          "pulse_phase_deg": 28
+        },
+        {
+          "kind": 5,
+          "start_angle_deg": 298.7,
+          "speed_mult": 1.15
+        },
+        {
+          "kind": 6,
+          "start_angle_deg": 111.5,
+          "speed_mult": 1.1,
+          "pulse_phase_deg": 261
+        },
+        {
+          "kind": 6,
+          "start_angle_deg": 184.4,
+          "speed_mult": 1.05,
+          "pulse_phase_deg": 28
+        }
+      ],
+      "items": [
+        {
+          "kind": 0,
+          "angle_deg": 31.8
+        },
+        {
+          "kind": 1,
+          "angle_deg": 31.8
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "flow": -1,
+      "planet": "Dust Band",
+      "moons": 0,
+      "hazards": [
+        {
+          "kind": 0,
+          "start_angle_deg": 332.6,
+          "scale": 0.97
+        },
+        {
+          "kind": 1,
+          "start_angle_deg": 26.3
+        },
+        {
+          "kind": 5,
+          "start_angle_deg": 75.8,
+          "speed_mult": 1.15,
+          "scale": 0.88
+        },
+        {
+          "kind": 3,
+          "start_angle_deg": 98.9,
+          "speed_mult": 0.9,
+          "scale": 0.75
+        },
+        {
+          "kind": 15,
+          "start_angle_deg": 136.4,
+          "speed_mult": 1.15,
+          "scale": 0.81
+        },
+        {
+          "kind": 3,
+          "start_angle_deg": 192.8,
+          "speed_mult": 0.85,
+          "scale": 1
+        },
+        {
+          "kind": 3,
+          "start_angle_deg": 216,
+          "speed_mult": 1.05,
+          "scale": 0.91
+        },
+        {
+          "kind": 1,
+          "start_angle_deg": 266.6
+        },
+        {
+          "kind": 5,
+          "start_angle_deg": 294.6,
+          "speed_mult": 1.05,
+          "scale": 0.98
+        }
+      ],
+      "items": []
+    },
+    {
+      "index": 6,
+      "flow": -0.5,
+      "planet": "Captured Body",
+      "moons": 0,
+      "hazards": [
+        {
+          "kind": 0,
+          "start_angle_deg": 149.4,
+          "scale": 0.86
+        },
+        {
+          "kind": 2,
+          "start_angle_deg": 186.8,
+          "speed_mult": 0.85,
+          "scale": 0.9
+        },
+        {
+          "kind": 15,
+          "start_angle_deg": 280.5,
+          "speed_mult": 1.35,
+          "scale": 0.76
+        },
+        {
+          "kind": 3,
+          "start_angle_deg": 353.5,
+          "speed_mult": 0.85,
+          "scale": 0.76
+        },
+        {
+          "kind": 6,
+          "start_angle_deg": 301.4,
+          "speed_mult": 1.15,
+          "pulse_phase_deg": 9
+        },
+        {
+          "kind": 15,
+          "start_angle_deg": 285.3,
+          "speed_mult": 0.75
+        },
+        {
+          "kind": 5,
+          "start_angle_deg": 298.7,
+          "speed_mult": 1.15
+        },
+        {
+          "kind": 6,
+          "start_angle_deg": 301.4,
+          "speed_mult": 1.15,
+          "pulse_phase_deg": 9
+        }
+      ],
+      "items": []
+    },
+    {
+      "index": 7,
+      "flow": -1,
+      "planet": "Shepherd Moon",
+      "moons": 0,
+      "hazards": [
+        {
+          "kind": 0,
+          "start_angle_deg": 124.8,
+          "scale": 0.83
+        },
+        {
+          "kind": 3,
+          "start_angle_deg": 218.4,
+          "speed_mult": 0.9,
+          "scale": 0.86
+        },
+        {
+          "kind": 6,
+          "start_angle_deg": 259.4,
+          "speed_mult": 1.1,
+          "pulse_phase_deg": 80
+        },
+        {
+          "kind": 1,
+          "start_angle_deg": 330.8
+        },
+        {
+          "kind": 15,
+          "start_angle_deg": 36.2,
+          "speed_mult": 1.1,
+          "scale": 0.78
+        },
+        {
+          "kind": 15,
+          "start_angle_deg": 326.7,
+          "speed_mult": 0.8
+        },
+        {
+          "kind": 15,
+          "start_angle_deg": 285.3,
+          "speed_mult": 0.75
+        },
+        {
+          "kind": 15,
+          "start_angle_deg": 326.7,
+          "speed_mult": 0.8
+        },
+        {
+          "kind": 15,
+          "start_angle_deg": 247.8,
+          "speed_mult": 1.15
+        }
+      ],
+      "items": []
+    },
+    {
+      "index": 8,
+      "flow": -1,
+      "planet": "Outer Belt",
+      "moons": 0,
+      "hazards": [
+        {
+          "kind": 0,
+          "start_angle_deg": 271.1,
+          "scale": 0.9
+        },
+        {
+          "kind": 1,
+          "start_angle_deg": 11.1
+        },
+        {
+          "kind": 15,
+          "start_angle_deg": 130.4,
+          "speed_mult": 1.35,
+          "scale": 0.76
+        },
+        {
+          "kind": 6,
+          "start_angle_deg": 222,
+          "speed_mult": 0.9,
+          "pulse_phase_deg": 25
+        },
+        {
+          "kind": 15,
+          "start_angle_deg": 247.8,
+          "speed_mult": 1.15
+        },
+        {
+          "kind": 15,
+          "start_angle_deg": 209.8,
+          "speed_mult": 1.3
+        },
+        {
+          "kind": 15,
+          "start_angle_deg": 209.8,
+          "speed_mult": 1.3
+        },
+        {
+          "kind": 6,
+          "start_angle_deg": 12.4,
+          "speed_mult": 0.75,
+          "pulse_phase_deg": 280
+        },
+        {
+          "kind": 15,
+          "start_angle_deg": 202,
+          "speed_mult": 0.85
+        }
+      ],
+      "items": []
+    },
+    {
+      "index": 9,
+      "flow": -0.5,
+      "planet": "Unnamed Rock",
+      "moons": 0,
+      "hazards": [
+        {
+          "kind": 0,
+          "start_angle_deg": 158.6,
+          "scale": 0.82
+        },
+        {
+          "kind": 2,
+          "start_angle_deg": 232.6,
+          "speed_mult": 0.7,
+          "scale": 0.88
+        },
+        {
+          "kind": 5,
+          "start_angle_deg": 359.1,
+          "speed_mult": 1.05,
+          "scale": 0.79
+        },
+        {
+          "kind": 6,
+          "start_angle_deg": 12.4,
+          "speed_mult": 0.75,
+          "pulse_phase_deg": 280
+        },
+        {
+          "kind": 15,
+          "start_angle_deg": 202,
+          "speed_mult": 0.85
+        },
+        {
+          "kind": 5,
+          "start_angle_deg": 167.8,
+          "speed_mult": 1.05
+        },
+        {
+          "kind": 5,
+          "start_angle_deg": 167.8,
+          "speed_mult": 1.05
+        },
+        {
+          "kind": 6,
+          "start_angle_deg": 208.8,
+          "speed_mult": 0.9,
+          "pulse_phase_deg": 190
+        },
+        {
+          "kind": 6,
+          "start_angle_deg": 200.7,
+          "speed_mult": 0.8,
+          "pulse_phase_deg": 304
+        },
+        {
+          "kind": 5,
+          "start_angle_deg": 8.2,
+          "speed_mult": 1.15
+        }
+      ],
+      "items": [
+        {
+          "kind": 0,
+          "angle_deg": 74.7
+        }
+      ]
+    }
+  ],
+  "virtual_orbits": [
+    {
+      "between": 2,
+      "slot": 0,
+      "flow": -1.75,
+      "items": [
+        {
+          "kind": 10,
+          "angle_deg": 334.3
+        }
+      ]
+    },
+    {
+      "between": 3,
+      "slot": 0,
+      "flow": 1.4,
+      "items": [
+        {
+          "kind": 0,
+          "angle_deg": 120.3
+        }
+      ]
+    },
+    {
+      "between": 5,
+      "slot": 0,
+      "flow": 1.75,
+      "items": [
+        {
+          "kind": 10,
+          "angle_deg": 129
+        },
+        {
+          "kind": 0,
+          "angle_deg": 128.4
+        },
+        {
+          "kind": 11,
+          "angle_deg": 295.5,
+          "slot": 0
+        }
+      ]
+    },
+    {
+      "between": 7,
+      "slot": 0,
+      "flow": 1.75,
+      "items": [
+        {
+          "kind": 10,
+          "angle_deg": 127.8
+        },
+        {
+          "kind": 0,
+          "angle_deg": 128
+        }
+      ]
+    },
+    {
+      "between": 8,
+      "slot": 0,
+      "flow": 1.75,
+      "items": [
+        {
+          "kind": 0,
+          "angle_deg": 129.6
+        },
+        {
+          "kind": 7,
+          "angle_deg": 130.1
+        }
+      ]
+    }
+  ],
+  "density_d": 0.36
+}
