@@ -246,10 +246,6 @@
         {
           "kind": 0,
           "angle_deg": 4.5
-        },
-        {
-          "kind": 5,
-          "angle_deg": 3
         }
       ]
     },
@@ -518,11 +514,11 @@
       "items": [
         {
           "kind": 0,
-          "angle_deg": 359.9
+          "angle_deg": 353.4
         },
         {
           "kind": 1,
-          "angle_deg": 360
+          "angle_deg": 6
         },
         {
           "kind": 7,
@@ -618,6 +614,12 @@
         {
           "kind": 0,
           "angle_deg": 0.5
+        },
+        {
+          "kind": 12,
+          "angle_deg": 172.7,
+          "id": "drift_1",
+          "tier": "epic"
         }
       ]
     },
@@ -1097,7 +1099,7 @@
       "items": [
         {
           "kind": 0,
-          "angle_deg": 350.5
+          "angle_deg": 348.5
         }
       ]
     },
@@ -1123,7 +1125,7 @@
         },
         {
           "kind": 0,
-          "angle_deg": 213.2
+          "angle_deg": 223.2
         },
         {
           "kind": 11,
@@ -1143,11 +1145,7 @@
         },
         {
           "kind": 0,
-          "angle_deg": 215.6
-        },
-        {
-          "kind": 5,
-          "angle_deg": 215.7
+          "angle_deg": 221.6
         }
       ]
     },
@@ -1162,11 +1160,11 @@
         },
         {
           "kind": 0,
-          "angle_deg": 210.8
+          "angle_deg": 204.8
         },
         {
           "kind": 1,
-          "angle_deg": 210.6
+          "angle_deg": 216.1
         },
         {
           "kind": 11,

@@ -161,10 +161,6 @@
         {
           "kind": 0,
           "angle_deg": 6.1
-        },
-        {
-          "kind": 8,
-          "angle_deg": 6.6
         }
       ]
     },
@@ -252,7 +248,7 @@
       "items": [
         {
           "kind": 0,
-          "angle_deg": 1.9
+          "angle_deg": 352.9
         },
         {
           "kind": 1,
@@ -784,7 +780,7 @@
       "items": [
         {
           "kind": 0,
-          "angle_deg": 349.1
+          "angle_deg": 334.1
         }
       ]
     },
@@ -810,11 +806,11 @@
         },
         {
           "kind": 0,
-          "angle_deg": 63.2
+          "angle_deg": 73.7
         },
         {
           "kind": 7,
-          "angle_deg": 63.5
+          "angle_deg": 53
         }
       ]
     },
@@ -829,7 +825,13 @@
         },
         {
           "kind": 0,
-          "angle_deg": 68
+          "angle_deg": 76.5
+        },
+        {
+          "kind": 5,
+          "angle_deg": 287.4,
+          "id": "sight_1",
+          "tier": "legendary"
         }
       ]
     }

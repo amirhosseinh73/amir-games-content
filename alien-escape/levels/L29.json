@@ -179,11 +179,7 @@
         },
         {
           "kind": 0,
-          "angle_deg": 12
-        },
-        {
-          "kind": 8,
-          "angle_deg": 9.6
+          "angle_deg": 37.5
         }
       ]
     },
@@ -613,7 +609,7 @@
       "items": [
         {
           "kind": 11,
-          "angle_deg": 106.7,
+          "angle_deg": 102.7,
           "slot": 1
         }
       ]
@@ -809,10 +805,6 @@
           "angle_deg": 46.8
         },
         {
-          "kind": 5,
-          "angle_deg": 47.1
-        },
-        {
           "kind": 11,
           "angle_deg": 301.4,
           "slot": 2
@@ -913,7 +905,7 @@
         },
         {
           "kind": 0,
-          "angle_deg": 106.5
+          "angle_deg": 98.5
         }
       ]
     },
@@ -927,8 +919,10 @@
           "angle_deg": 109.5
         },
         {
-          "kind": 5,
-          "angle_deg": 108.5
+          "kind": 8,
+          "angle_deg": 309.9,
+          "id": "ghost_1",
+          "tier": "epic"
         }
       ]
     },
@@ -943,11 +937,11 @@
         },
         {
           "kind": 0,
-          "angle_deg": 112.8
+          "angle_deg": 105.8
         },
         {
           "kind": 7,
-          "angle_deg": 112.8
+          "angle_deg": 119.8
         }
       ]
     }

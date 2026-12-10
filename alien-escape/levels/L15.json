@@ -863,11 +863,11 @@
         },
         {
           "kind": 0,
-          "angle_deg": 353.3
+          "angle_deg": 12.8
         },
         {
           "kind": 7,
-          "angle_deg": 350.4
+          "angle_deg": 328.4
         }
       ]
     },
@@ -879,10 +879,6 @@
         {
           "kind": 0,
           "angle_deg": 44.4
-        },
-        {
-          "kind": 5,
-          "angle_deg": 44.9
         }
       ]
     },
@@ -897,11 +893,7 @@
         },
         {
           "kind": 0,
-          "angle_deg": 139.3
-        },
-        {
-          "kind": 5,
-          "angle_deg": 139.3
+          "angle_deg": 148.8
         }
       ]
     },
@@ -927,7 +919,7 @@
         },
         {
           "kind": 0,
-          "angle_deg": 131.2
+          "angle_deg": 136.7
         }
       ]
     }

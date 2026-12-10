@@ -954,7 +954,7 @@
       "items": [
         {
           "kind": 0,
-          "angle_deg": 116.9
+          "angle_deg": 120.4
         },
         {
           "kind": 6,
@@ -1058,7 +1058,7 @@
       "items": [
         {
           "kind": 0,
-          "angle_deg": 146.5
+          "angle_deg": 144
         },
         {
           "kind": 1,
@@ -1555,7 +1555,7 @@
         },
         {
           "kind": 0,
-          "angle_deg": 252.4
+          "angle_deg": 244.4
         }
       ]
     },
@@ -1570,7 +1570,7 @@
         },
         {
           "kind": 0,
-          "angle_deg": 240
+          "angle_deg": 246
         }
       ]
     },
@@ -1581,7 +1581,7 @@
       "items": [
         {
           "kind": 0,
-          "angle_deg": 235.6
+          "angle_deg": 238.6
         },
         {
           "kind": 7,
@@ -1605,7 +1605,7 @@
         },
         {
           "kind": 0,
-          "angle_deg": 232.1
+          "angle_deg": 235.6
         }
       ]
     }

@@ -164,7 +164,7 @@
         },
         {
           "kind": 0,
-          "angle_deg": 3.4
+          "angle_deg": 33.9
         }
       ]
     },
@@ -415,7 +415,7 @@
       "items": [
         {
           "kind": 0,
-          "angle_deg": 25
+          "angle_deg": 32.5
         },
         {
           "kind": 6,
@@ -961,6 +961,12 @@
         {
           "kind": 0,
           "angle_deg": 77.3
+        },
+        {
+          "kind": 5,
+          "angle_deg": 335.2,
+          "id": "sight_1",
+          "tier": "legendary"
         }
       ]
     },
@@ -1275,7 +1281,7 @@
       "items": [
         {
           "kind": 0,
-          "angle_deg": 350.1
+          "angle_deg": 348.6
         }
       ]
     },
@@ -1287,10 +1293,6 @@
         {
           "kind": 0,
           "angle_deg": 42.5
-        },
-        {
-          "kind": 2,
-          "angle_deg": 43
         }
       ]
     },
@@ -1305,15 +1307,11 @@
         },
         {
           "kind": 0,
-          "angle_deg": 63.8
+          "angle_deg": 52.3
         },
         {
           "kind": 7,
-          "angle_deg": 65
-        },
-        {
-          "kind": 2,
-          "angle_deg": 64.9
+          "angle_deg": 78
         }
       ]
     },
@@ -1328,7 +1326,7 @@
         },
         {
           "kind": 0,
-          "angle_deg": 169.7
+          "angle_deg": 178.2
         },
         {
           "kind": 11,
@@ -1348,7 +1346,7 @@
         },
         {
           "kind": 0,
-          "angle_deg": 168.4
+          "angle_deg": 162.9
         }
       ]
     }

@@ -539,7 +539,14 @@
           "speed_mult": 0.7
         }
       ],
-      "items": []
+      "items": [
+        {
+          "kind": 8,
+          "angle_deg": 42.2,
+          "id": "ghost_1",
+          "tier": "epic"
+        }
+      ]
     },
     {
       "index": 7,
@@ -752,6 +759,12 @@
           "kind": 11,
           "angle_deg": 305.8,
           "slot": 2
+        },
+        {
+          "kind": 5,
+          "angle_deg": 256.4,
+          "id": "sight_1",
+          "tier": "legendary"
         }
       ]
     },
@@ -1030,10 +1043,6 @@
         {
           "kind": 10,
           "angle_deg": 233.1
-        },
-        {
-          "kind": 8,
-          "angle_deg": 233.7
         }
       ]
     },
@@ -1064,7 +1073,7 @@
         },
         {
           "kind": 0,
-          "angle_deg": 245.9
+          "angle_deg": 238.9
         }
       ]
     },
@@ -1072,20 +1081,7 @@
       "between": 8,
       "slot": 0,
       "flow": 1.15,
-      "items": [
-        {
-          "kind": 3,
-          "angle_deg": 242.6
-        },
-        {
-          "kind": 3,
-          "angle_deg": 241.9
-        },
-        {
-          "kind": 4,
-          "angle_deg": 242.2
-        }
-      ]
+      "items": []
     },
     {
       "between": 9,
@@ -1098,11 +1094,7 @@
         },
         {
           "kind": 0,
-          "angle_deg": 253.4
-        },
-        {
-          "kind": 4,
-          "angle_deg": 253.8
+          "angle_deg": 259.4
         },
         {
           "kind": 11,

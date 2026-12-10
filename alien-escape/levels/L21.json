@@ -660,14 +660,10 @@
       "items": [
         {
           "kind": 0,
-          "angle_deg": 50.6
+          "angle_deg": 54.6
         },
         {
           "kind": 1,
-          "angle_deg": 50
-        },
-        {
-          "kind": 4,
           "angle_deg": 50
         },
         {
@@ -823,7 +819,14 @@
           "wobble_phase_deg": 264
         }
       ],
-      "items": []
+      "items": [
+        {
+          "kind": 5,
+          "angle_deg": 322.3,
+          "id": "sight_1",
+          "tier": "legendary"
+        }
+      ]
     },
     {
       "index": 11,
@@ -1102,7 +1105,7 @@
         },
         {
           "kind": 0,
-          "angle_deg": 329.6
+          "angle_deg": 351.1
         },
         {
           "kind": 11,
@@ -1133,11 +1136,11 @@
         },
         {
           "kind": 0,
-          "angle_deg": 145
+          "angle_deg": 152
         },
         {
           "kind": 1,
-          "angle_deg": 144.1
+          "angle_deg": 136.6
         }
       ]
     },
@@ -1152,15 +1155,11 @@
         },
         {
           "kind": 0,
-          "angle_deg": 145.9
+          "angle_deg": 150.9
         },
         {
           "kind": 6,
-          "angle_deg": 145.7
-        },
-        {
-          "kind": 4,
-          "angle_deg": 146
+          "angle_deg": 140.7
         },
         {
           "kind": 11,

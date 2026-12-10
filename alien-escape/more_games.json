@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "games": [
+    {
+      "id": "ring_run",
+      "title": "Ring Run",
+      "package": "com.amir.games.ringrun",
+      "status": "coming_soon",
+      "icon": "ring_run"
+    },
+    {
+      "id": "baby_chaos",
+      "title": "Baby Chaos",
+      "package": "",
+      "status": "coming_soon",
+      "icon": "baby_chaos"
+    },
+    {
+      "id": "next_1",
+      "title": "",
+      "package": "",
+      "status": "coming_soon",
+      "icon": ""
+    },
+    {
+      "id": "next_2",
+      "title": "",
+      "package": "",
+      "status": "coming_soon",
+      "icon": ""
+    },
+    {
+      "id": "next_3",
+      "title": "",
+      "package": "",
+      "status": "coming_soon",
+      "icon": ""
+    }
+  ]
+}

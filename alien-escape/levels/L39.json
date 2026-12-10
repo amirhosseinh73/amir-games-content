@@ -558,7 +558,7 @@
       "items": [
         {
           "kind": 0,
-          "angle_deg": 24.1
+          "angle_deg": 29.6
         },
         {
           "kind": 2,
@@ -876,7 +876,7 @@
       "items": [
         {
           "kind": 0,
-          "angle_deg": 48.3
+          "angle_deg": 52.3
         },
         {
           "kind": 6,
@@ -1067,10 +1067,6 @@
       "items": [
         {
           "kind": 0,
-          "angle_deg": 59.9
-        },
-        {
-          "kind": 8,
           "angle_deg": 59.9
         }
       ]
@@ -1286,7 +1282,7 @@
         },
         {
           "kind": 0,
-          "angle_deg": 350.5
+          "angle_deg": 23.5
         }
       ]
     },
@@ -1297,7 +1293,7 @@
       "items": [
         {
           "kind": 0,
-          "angle_deg": 32.9
+          "angle_deg": 22.4
         },
         {
           "kind": 2,
@@ -1316,7 +1312,7 @@
         },
         {
           "kind": 0,
-          "angle_deg": 77.8
+          "angle_deg": 89.8
         }
       ]
     },
@@ -1331,7 +1327,13 @@
         },
         {
           "kind": 0,
-          "angle_deg": 153
+          "angle_deg": 158.5
+        },
+        {
+          "kind": 13,
+          "angle_deg": 56.9,
+          "id": "bomb_1",
+          "tier": "epic"
         }
       ]
     }

@@ -13,7 +13,7 @@
   "crystals_required": 4,
   "speed_scale": 2.086,
   "par": 71.2,
-  "time_limit": 106.9,
+  "time_limit": 110.9,
   "gate_zone_orbits": 0,
   "hunter": 4,
   "warden": {
@@ -259,11 +259,6 @@
           "kind": 16,
           "start_angle_deg": 27,
           "speed_mult": 1.15
-        },
-        {
-          "kind": 3,
-          "start_angle_deg": 131.9,
-          "speed_mult": 0.8
         }
       ],
       "items": [
@@ -360,11 +355,6 @@
           "kind": 15,
           "start_angle_deg": 248.5,
           "speed_mult": 0.55
-        },
-        {
-          "kind": 3,
-          "start_angle_deg": 186.3,
-          "speed_mult": 0.65
         }
       ],
       "items": [
@@ -466,11 +456,6 @@
           "kind": 3,
           "start_angle_deg": 65.9,
           "speed_mult": 0.55
-        },
-        {
-          "kind": 16,
-          "start_angle_deg": 1.2,
-          "speed_mult": 0.7
         }
       ],
       "items": []
@@ -560,11 +545,6 @@
           "kind": 5,
           "start_angle_deg": 345.2,
           "speed_mult": 0.65
-        },
-        {
-          "kind": 5,
-          "start_angle_deg": 148.1,
-          "speed_mult": 0.5
         }
       ],
       "items": []
@@ -669,11 +649,6 @@
           "kind": 3,
           "start_angle_deg": 36.3,
           "speed_mult": 0.98
-        },
-        {
-          "kind": 5,
-          "start_angle_deg": 21.2,
-          "speed_mult": 0.65
         }
       ],
       "items": []
@@ -767,11 +742,6 @@
           "start_angle_deg": 292.3,
           "speed_mult": 1.25,
           "pulse_phase_deg": 289
-        },
-        {
-          "kind": 17,
-          "start_angle_deg": 190.1,
-          "speed_mult": 1.65
         }
       ],
       "items": []
@@ -865,11 +835,6 @@
           "kind": 17,
           "start_angle_deg": 266.4,
           "speed_mult": 0.85
-        },
-        {
-          "kind": 15,
-          "start_angle_deg": 120.8,
-          "speed_mult": 1.15
         }
       ],
       "items": []
@@ -968,11 +933,6 @@
           "start_angle_deg": 193.2,
           "speed_mult": 0.6,
           "wobble_phase_deg": 172
-        },
-        {
-          "kind": 17,
-          "start_angle_deg": 345.1,
-          "speed_mult": 0.7
         }
       ],
       "items": [
@@ -1073,11 +1033,6 @@
           "kind": 3,
           "start_angle_deg": 62.2,
           "speed_mult": 0.86
-        },
-        {
-          "kind": 3,
-          "start_angle_deg": 59.1,
-          "speed_mult": 0.86
         }
       ],
       "items": []
@@ -1169,12 +1124,6 @@
           "start_angle_deg": 185.1,
           "speed_mult": 0.8,
           "wobble_phase_deg": 67
-        },
-        {
-          "kind": 7,
-          "start_angle_deg": 301,
-          "speed_mult": 1.25,
-          "wobble_phase_deg": 222
         }
       ],
       "items": []
@@ -1268,17 +1217,12 @@
           "kind": 5,
           "start_angle_deg": 234.2,
           "speed_mult": 0.85
-        },
-        {
-          "kind": 17,
-          "start_angle_deg": 32.9,
-          "speed_mult": 0.75
         }
       ],
       "items": [
         {
           "kind": 0,
-          "angle_deg": 52
+          "angle_deg": 55
         },
         {
           "kind": 2,
@@ -1374,15 +1318,16 @@
           "start_angle_deg": 117.3,
           "speed_mult": 2.05,
           "pulse_phase_deg": 13
-        },
-        {
-          "kind": 7,
-          "start_angle_deg": 250.1,
-          "speed_mult": 1.25,
-          "wobble_phase_deg": 163
         }
       ],
-      "items": []
+      "items": [
+        {
+          "kind": 13,
+          "angle_deg": 214.8,
+          "id": "bomb_1",
+          "tier": "epic"
+        }
+      ]
     },
     {
       "index": 15,
@@ -1461,11 +1406,6 @@
           "kind": 17,
           "start_angle_deg": 337,
           "speed_mult": 1.1
-        },
-        {
-          "kind": 3,
-          "start_angle_deg": 100.5,
-          "speed_mult": 0.65
         }
       ],
       "items": [
@@ -1562,12 +1502,6 @@
           "kind": 3,
           "start_angle_deg": 13.1,
           "speed_mult": 1.4
-        },
-        {
-          "kind": 6,
-          "start_angle_deg": 237.7,
-          "speed_mult": 2.05,
-          "pulse_phase_deg": 2
         }
       ],
       "items": []
@@ -1593,10 +1527,6 @@
         {
           "kind": 0,
           "angle_deg": 85.7
-        },
-        {
-          "kind": 5,
-          "angle_deg": 85
         }
       ]
     },
@@ -1611,7 +1541,7 @@
         },
         {
           "kind": 0,
-          "angle_deg": 91.6
+          "angle_deg": 99.6
         },
         {
           "kind": 11,
@@ -1628,10 +1558,6 @@
         {
           "kind": 2,
           "angle_deg": 95.3
-        },
-        {
-          "kind": 5,
-          "angle_deg": 95.1
         }
       ]
     },
@@ -1657,11 +1583,11 @@
         },
         {
           "kind": 0,
-          "angle_deg": 121.1
+          "angle_deg": 124.6
         },
         {
           "kind": 7,
-          "angle_deg": 120.5
+          "angle_deg": 116.5
         },
         {
           "kind": 11,
@@ -1671,5 +1597,6 @@
       ]
     }
   ],
-  "density_d": 0.957
+  "density_d": 0.957,
+  "density_scale": 0.95
 }

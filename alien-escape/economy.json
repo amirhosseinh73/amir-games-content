@@ -10,5 +10,35 @@
       "daily_cap": 8,
       "cooldown_s": 600
     }
+  },
+  "coin_triple": {
+    "short": {
+      "price": 20,
+      "minutes": 30
+    },
+    "medium": {
+      "price": 40,
+      "minutes": 120
+    },
+    "long": {
+      "price": 60,
+      "minutes": 480
+    }
+  },
+  "pre_level": {
+    "ad_start_enabled": true,
+    "ad_start_max_units": 99,
+    "extra_time": {
+      "price": 40,
+      "max": 6
+    },
+    "extra_heart": {
+      "price": 80,
+      "max": 2
+    },
+    "extra_bomb": {
+      "price": 100,
+      "max": 3
+    }
   }
 }

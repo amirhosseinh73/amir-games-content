@@ -121,7 +121,7 @@
       "items": [
         {
           "kind": 0,
-          "angle_deg": 7.2
+          "angle_deg": 352.2
         },
         {
           "kind": 1,
@@ -530,15 +530,11 @@
         },
         {
           "kind": 0,
-          "angle_deg": 43.5
-        },
-        {
-          "kind": 2,
-          "angle_deg": 45.1
+          "angle_deg": 60.5
         },
         {
           "kind": 7,
-          "angle_deg": 43.8
+          "angle_deg": 27.8
         }
       ]
     },
@@ -555,6 +551,12 @@
           "kind": 11,
           "angle_deg": 200.3,
           "slot": 1
+        },
+        {
+          "kind": 5,
+          "angle_deg": 352.1,
+          "id": "sight_1",
+          "tier": "legendary"
         }
       ]
     },
@@ -569,7 +571,7 @@
         },
         {
           "kind": 0,
-          "angle_deg": 57.3
+          "angle_deg": 47.3
         }
       ]
     },
@@ -600,7 +602,7 @@
         },
         {
           "kind": 0,
-          "angle_deg": 61.3
+          "angle_deg": 68.8
         }
       ]
     }

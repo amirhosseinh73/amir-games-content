@@ -260,7 +260,7 @@
       "items": [
         {
           "kind": 0,
-          "angle_deg": 31.8
+          "angle_deg": 40.3
         },
         {
           "kind": 1,
@@ -434,7 +434,14 @@
           "speed_mult": 1.15
         }
       ],
-      "items": []
+      "items": [
+        {
+          "kind": 8,
+          "angle_deg": 72.9,
+          "id": "ghost_1",
+          "tier": "epic"
+        }
+      ]
     },
     {
       "index": 8,
@@ -596,7 +603,7 @@
         },
         {
           "kind": 0,
-          "angle_deg": 128.4
+          "angle_deg": 118.9
         },
         {
           "kind": 11,
@@ -616,7 +623,7 @@
         },
         {
           "kind": 0,
-          "angle_deg": 128
+          "angle_deg": 135.5
         }
       ]
     },
@@ -627,7 +634,7 @@
       "items": [
         {
           "kind": 0,
-          "angle_deg": 129.6
+          "angle_deg": 125.6
         },
         {
           "kind": 7,

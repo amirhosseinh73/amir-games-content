@@ -143,6 +143,12 @@
           "kind": 5,
           "start_angle_deg": 4.8,
           "speed_mult": 0.74
+        },
+        {
+          "kind": 6,
+          "start_angle_deg": 239.1,
+          "speed_mult": 0.7,
+          "pulse_phase_deg": 69
         }
       ],
       "items": []
@@ -200,6 +206,11 @@
           "kind": 5,
           "start_angle_deg": 351.4,
           "speed_mult": 0.9
+        },
+        {
+          "kind": 3,
+          "start_angle_deg": 253.4,
+          "speed_mult": 1.05
         }
       ],
       "items": []
@@ -256,6 +267,11 @@
           "start_angle_deg": 138.5,
           "speed_mult": 0.75,
           "scale": 0.77
+        },
+        {
+          "kind": 5,
+          "start_angle_deg": 124.1,
+          "speed_mult": 0.7
         }
       ],
       "items": [
@@ -263,6 +279,12 @@
           "kind": 11,
           "angle_deg": 106.8,
           "slot": 1
+        },
+        {
+          "kind": 13,
+          "angle_deg": 356,
+          "id": "bomb_1",
+          "tier": "epic"
         }
       ]
     },
@@ -328,6 +350,11 @@
           "kind": 5,
           "start_angle_deg": 8.5,
           "speed_mult": 0.88
+        },
+        {
+          "kind": 15,
+          "start_angle_deg": 28.6,
+          "speed_mult": 0.75
         }
       ],
       "items": []
@@ -391,6 +418,11 @@
           "start_angle_deg": 311.7,
           "speed_mult": 1.05,
           "wobble_phase_deg": 279
+        },
+        {
+          "kind": 15,
+          "start_angle_deg": 243.3,
+          "speed_mult": 1.55
         }
       ],
       "items": []
@@ -527,6 +559,12 @@
           "kind": 3,
           "start_angle_deg": 70.7,
           "speed_mult": 1.7
+        },
+        {
+          "kind": 6,
+          "start_angle_deg": 135,
+          "speed_mult": 1.7,
+          "pulse_phase_deg": 71
         }
       ],
       "items": [
@@ -549,11 +587,11 @@
         },
         {
           "kind": 0,
-          "angle_deg": 350.8
+          "angle_deg": 316.3
         },
         {
           "kind": 1,
-          "angle_deg": 353.7
+          "angle_deg": 26.2
         }
       ]
     },
@@ -581,10 +619,6 @@
         {
           "kind": 0,
           "angle_deg": 68.6
-        },
-        {
-          "kind": 2,
-          "angle_deg": 68.8
         }
       ]
     },
@@ -599,11 +633,11 @@
         },
         {
           "kind": 0,
-          "angle_deg": 99.8
+          "angle_deg": 86.8
         },
         {
           "kind": 6,
-          "angle_deg": 100
+          "angle_deg": 112.5
         }
       ]
     },
@@ -618,7 +652,7 @@
         },
         {
           "kind": 0,
-          "angle_deg": 103.2
+          "angle_deg": 111.7
         },
         {
           "kind": 11,
@@ -628,5 +662,6 @@
       ]
     }
   ],
-  "density_d": 0.45
+  "density_d": 0.45,
+  "density_scale": 1.1
 }
