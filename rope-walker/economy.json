@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "_comment": "Generated from tools/content/economy_plan.json. Fields: docs/CONTENT_SCHEMAS.md > economy.json.",
+  "continues": { "max": 5, "free": 2, "prices": [50, 75, 100] },
+  "level_reward": { "first_clear_coins": 10, "coins_per_star": 5, "boss_multiplier": 3, "boss_first_clear_crystals": 1 },
+  "crystal_rewards": { "season_all_three_stars": 5 },
+  "items": [
+    { "id": "wind_resist", "price_coins": 40, "unlock_level": 2, "duration_s": 20 },
+    { "id": "shoo_birds", "price_coins": 30, "unlock_level": 3, "duration_s": 12 },
+    { "id": "freeze_resist", "price_coins": 40, "unlock_level": 44, "whole_level": true }
+  ],
+  "pre_level": { "arming": true, "max_per_item": 1 },
+  "cosmetics": {
+    "sticks": [
+      { "id": "stick_ash", "price": { "currency": "coins", "amount": 0 }, "starter": true },
+      { "id": "stick_walnut", "price": { "currency": "coins", "amount": 600 } },
+      { "id": "stick_bamboo", "price": { "currency": "coins", "amount": 1200 } },
+      { "id": "stick_silver", "price": { "currency": "crystals", "amount": 25 } }
+    ],
+    "outfits": [
+      { "id": "outfit_messenger", "price": { "currency": "coins", "amount": 0 }, "starter": true },
+      { "id": "outfit_mountaineer", "price": { "currency": "coins", "amount": 900 } },
+      { "id": "outfit_night_rider", "price": { "currency": "crystals", "amount": 20 } },
+      { "id": "outfit_frost_guard", "price": { "currency": "crystals", "amount": 35 } }
+    ]
+  },
+  "iap": [
+    { "id": "remove_ads", "price_eur": 1.99, "grants": { "remove_ads": true } },
+    { "id": "coins_small", "price_eur": 0.99, "grants": { "coins": 500 } },
+    { "id": "coins_medium", "price_eur": 1.99, "grants": { "coins": 1200 } },
+    { "id": "coins_large", "price_eur": 2.99, "grants": { "coins": 2000 } },
+    { "id": "crystals_pack", "price_eur": 2.99, "grants": { "crystals": 30 } },
+    {
+      "id": "starter_pack",
+      "price_eur": 0.99,
+      "once": true,
+      "grants": { "coins": 400, "crystals": 5, "cosmetic": "outfit_mountaineer" }
+    }
+  ],
+  "shop_ads": { "free_gift_share": 0.5, "daily_cap": 6, "coins_per_claim": 40, "cooldown_s": 600 },
+  "interstitial": { "every_levels": 3, "min_gap_s": 180, "first_level": 4, "after_fail": false, "in_boss": false, "on_menu_return": true }
+}

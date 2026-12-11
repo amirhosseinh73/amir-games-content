@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "_comment": "Generated from tools/content/more_games_plan.json. Icons: assets/ui/more_games/<icon>.png in the game.",
+  "slots": [
+    { "id": "alien_escape", "status": "available", "title": "Alien Escape", "package": "com.amir.games.alienescape", "icon": "alien_escape", "store_url": "market://details?id=com.amir.games.alienescape", "web_url": "https://play.google.com/store/apps/details?id=com.amir.games.alienescape" },
+    { "id": "ring_run", "status": "available", "title": "Ring Run", "package": "com.amir.games.ringrun", "icon": "ring_run", "store_url": "market://details?id=com.amir.games.ringrun", "web_url": "https://play.google.com/store/apps/details?id=com.amir.games.ringrun" },
+    { "id": "baby_chaos_1", "status": "available", "title": "Baby Chaos 1", "package": "com.amir.games.babychaos1", "icon": "baby_chaos_1", "store_url": "market://details?id=com.amir.games.babychaos1", "web_url": "https://play.google.com/store/apps/details?id=com.amir.games.babychaos1" },
+    { "id": "next_1", "status": "coming_soon" },
+    { "id": "next_2", "status": "coming_soon" }
+  ]
+}
